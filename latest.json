@@ -1,14 +1,15 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.57",
-  "versionCode": 57,
-  "apk": "TeBieBox-0.0.57-tebiebox-github-update.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.57/TeBieBox-0.0.57-tebiebox-github-update.apk",
-  "sha256": "634078a592b9d8bec3700ba9aae2848022795a83e72a3590c9bbb0f77788b1a3",
-  "size": 18337398,
+  "versionName": "0.0.60",
+  "versionCode": 60,
+  "apk": "TeBieBox-0.0.60-settings-glass-test.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.60/TeBieBox-0.0.60-settings-glass-test.apk",
+  "sha256": "d9e132e04318bc8b52c98c4a75afc9250232aedac33322f56cf9561b9ea319bc",
+  "size": 18312815,
   "notes": [
-    "应用包名改为 com.mydrn.tebiebox；作为新应用独立安装，旧版数据不会自动迁移。",
-    "接入 GitHub 更新，支持版本检查、更新说明、下载进度和系统安装。",
-    "校验安装包大小、SHA-256、包名、版本和签名。"
+    "设置页九个分组默认折叠，重新进入时恢复折叠状态。",
+    "主题与默认入口滑块加入液态玻璃效果，保留拖动、键盘操作、低动效与无 WebGL 回退。",
+    "设置密钥与非凡验证密码支持明文显示和编辑，保留保存及密码验证流程。",
+    "沿用 com.mydrn.tebiebox 包名和签名；页面及更新流程回归通过，实体 Android 与车辆尚待验收。"
   ]
 }
