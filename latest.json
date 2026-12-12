@@ -1,13 +1,16 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.63",
-  "versionCode": 63,
-  "apk": "TeBieBox-0.0.63-update-proxy-test.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.63/TeBieBox-0.0.63-update-proxy-test.apk",
-  "sha256": "301b64c8eae81e50a4a0a0c24b04ec52b7afdd0f0b5e535fe74e1a830499be29",
-  "size": 7955809,
+  "versionName": "0.0.65",
+  "versionCode": 65,
+  "apk": "TeBieBox-0.0.65-screen-cast-fix.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.65/TeBieBox-0.0.65-screen-cast-fix.apk",
+  "sha256": "3d5b5a2f2114aad876f23383509249053e550391348dfe07021c9a38e6eeef12",
+  "size": 7976371,
   "notes": [
-    "APP 更新检查与安装包下载按 GHFast、GH-Proxy、GitHub 官方顺序自动回退。",
-    "下载中断或文件校验失败后清理残包并更换线路，保留大小、SHA-256、包名、版本和同签名验证。"
+    "新增手机投屏测试功能：在设置中开启录屏，车机浏览器连接同一热点或可互访局域网，打开本机地址并输入八位连接码。",
+    "修正可能造成已连接但画面黑色的截图像素转换；Android 14 及以上请求整个屏幕共享。",
+    "提供三档画质、采集帧数和图片大小，增加全黑画面与共享内容不可见提示；本版仅传画面，不传声音或远程触控。",
+    "保留更新加速、小特/非凡功能和七份固件，沿用原包名与签名，可覆盖升级。",
+    "投屏仍为测试功能：像素、传输协议和浏览器回归通过，真实手机与车机效果仍需复测。"
   ]
 }
