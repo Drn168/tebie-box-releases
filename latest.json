@@ -1,15 +1,13 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.62",
-  "versionCode": 62,
-  "apk": "TeBieBox-0.0.62-static-slim-test.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.62/TeBieBox-0.0.62-static-slim-test.apk",
-  "sha256": "207d2bab32bbee50e13febc8f40c7262c4fbb49d8a2734418d17956aa15e3441",
+  "versionName": "0.0.63",
+  "versionCode": 63,
+  "apk": "TeBieBox-0.0.63-update-proxy-test.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.63/TeBieBox-0.0.63-update-proxy-test.apk",
+  "sha256": "301b64c8eae81e50a4a0a0c24b04ec52b7afdd0f0b5e535fe74e1a830499be29",
   "size": 7955809,
   "notes": [
-    "移除误带的旧360°/3D入口及484个环绕资源，安装包约7.96MB，保留静态车辆展示。",
-    "替换Cybercab与Robovan为透明底车图，新增用户提供的Cyber轿跑（自定义）外观，可手动选择保存，不参与TeslaMate自动车型识别。",
-    "保留车辆名称同一行居中的地区、天气和温度，点击查看详情；首页随七类天气与昼夜切换背景。",
-    "同包名同签名，可覆盖现有com.mydrn.tebiebox测试版；天气、外观、首页模拟回归及包体完整性已验证，实体Android与车辆待验收。"
+    "APP 更新检查与安装包下载按 GHFast、GH-Proxy、GitHub 官方顺序自动回退。",
+    "下载中断或文件校验失败后清理残包并更换线路，保留大小、SHA-256、包名、版本和同签名验证。"
   ]
 }
