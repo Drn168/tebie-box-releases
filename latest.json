@@ -1,15 +1,15 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.60",
-  "versionCode": 60,
-  "apk": "TeBieBox-0.0.60-settings-glass-test.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.60/TeBieBox-0.0.60-settings-glass-test.apk",
-  "sha256": "d9e132e04318bc8b52c98c4a75afc9250232aedac33322f56cf9561b9ea319bc",
-  "size": 18312815,
+  "versionName": "0.0.62",
+  "versionCode": 62,
+  "apk": "TeBieBox-0.0.62-static-slim-test.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.62/TeBieBox-0.0.62-static-slim-test.apk",
+  "sha256": "207d2bab32bbee50e13febc8f40c7262c4fbb49d8a2734418d17956aa15e3441",
+  "size": 7955809,
   "notes": [
-    "设置页九个分组默认折叠，重新进入时恢复折叠状态。",
-    "主题与默认入口滑块加入液态玻璃效果，保留拖动、键盘操作、低动效与无 WebGL 回退。",
-    "设置密钥与非凡验证密码支持明文显示和编辑，保留保存及密码验证流程。",
-    "沿用 com.mydrn.tebiebox 包名和签名；页面及更新流程回归通过，实体 Android 与车辆尚待验收。"
+    "移除误带的旧360°/3D入口及484个环绕资源，安装包约7.96MB，保留静态车辆展示。",
+    "替换Cybercab与Robovan为透明底车图，新增用户提供的Cyber轿跑（自定义）外观，可手动选择保存，不参与TeslaMate自动车型识别。",
+    "保留车辆名称同一行居中的地区、天气和温度，点击查看详情；首页随七类天气与昼夜切换背景。",
+    "同包名同签名，可覆盖现有com.mydrn.tebiebox测试版；天气、外观、首页模拟回归及包体完整性已验证，实体Android与车辆待验收。"
   ]
 }
