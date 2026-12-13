@@ -1,16 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.65",
-  "versionCode": 65,
-  "apk": "TeBieBox-0.0.65-screen-cast-fix.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.65/TeBieBox-0.0.65-screen-cast-fix.apk",
-  "sha256": "3d5b5a2f2114aad876f23383509249053e550391348dfe07021c9a38e6eeef12",
-  "size": 7976371,
+  "versionName": "0.0.67",
+  "versionCode": 67,
+  "apk": "TeBieBox-0.0.67-screen-cast-ui-test.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.67/TeBieBox-0.0.67-screen-cast-ui-test.apk",
+  "sha256": "5a7b26f7138d139820f9ca4e5141771900b62961bf5242fcbdd0ba272c4472ae",
+  "size": 8017445,
   "notes": [
-    "新增手机投屏测试功能：在设置中开启录屏，车机浏览器连接同一热点或可互访局域网，打开本机地址并输入八位连接码。",
-    "修正可能造成已连接但画面黑色的截图像素转换；Android 14 及以上请求整个屏幕共享。",
-    "提供三档画质、采集帧数和图片大小，增加全黑画面与共享内容不可见提示；本版仅传画面，不传声音或远程触控。",
-    "保留更新加速、小特/非凡功能和七份固件，沿用原包名与签名，可覆盖升级。",
-    "投屏仍为测试功能：像素、传输协议和浏览器回归通过，真实手机与车机效果仍需复测。"
+    "0.0.67 投屏 Review 与界面改进：修正重复取帧、无有效首帧反复重连、全屏缺少退出入口、过期授权回调与停止状态等待；重做深浅主题手机设置卡片与深色浏览器配对/观看页，增加地址与连接码复制。123 项协议断言、55 项像素断言、最终 APK 提取页面与 5 项接收页故障回归通过；实际 Android 录屏、热点与车机仍待复测。"
   ]
 }
