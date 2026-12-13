@@ -1,14 +1,13 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.69",
-  "versionCode": 69,
-  "apk": "TeBieBox-0.0.69.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.69/TeBieBox-0.0.69.apk",
-  "sha256": "52ec03b19d331d04e08d168a0dcfcfff6579c78866741dd677f2da8549fff494",
+  "versionName": "0.0.70",
+  "versionCode": 70,
+  "apk": "TeBieBox-0.0.70.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.70/TeBieBox-0.0.70.apk",
+  "sha256": "2a3f87e8905e4b21303f8c6766251071713b01a6bc733850e9e3e8de3a8848e7",
   "size": 8071121,
   "notes": [
-    "手机投屏默认使用系统选择，可在支持的设备上共享单个应用，也可手动选择整个屏幕。连接码改为四位数字。",
-    "手机提前采集首帧，未收到画面时尝试恢复。接收页可自动切换到 HTTP 兼容模式，超时后给出提示。手机端新增采集帧数和车机取帧次数。",
-    "已通过浏览器与投屏服务联测。OPPO Find X9 Ultra 的系统授权、录屏和实际车机连接仍需实机验证。"
+    "首页车辆概览卡片默认显示海岸背景，无车辆定位或天气数据时也能显示。已启用的自定义壁纸优先。",
+    "增强雨雪和雷雨效果，适配深浅主题。保留 0.0.69 的投屏修复、四位连接码和液态玻璃按钮。"
   ]
 }
