@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.67",
-  "versionCode": 67,
-  "apk": "TeBieBox-0.0.67-screen-cast-ui-test.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.67/TeBieBox-0.0.67-screen-cast-ui-test.apk",
-  "sha256": "5a7b26f7138d139820f9ca4e5141771900b62961bf5242fcbdd0ba272c4472ae",
-  "size": 8017445,
+  "versionName": "0.0.68",
+  "versionCode": 68,
+  "apk": "TeBieBox-0.0.68.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.68/TeBieBox-0.0.68.apk",
+  "sha256": "a6d00b387a7cec4787e385a13b3d3f477b156b34dcf864b5d14da1af2602a1d2",
+  "size": 8067025,
   "notes": [
-    "0.0.67 投屏 Review 与界面改进：修正重复取帧、无有效首帧反复重连、全屏缺少退出入口、过期授权回调与停止状态等待；重做深浅主题手机设置卡片与深色浏览器配对/观看页，增加地址与连接码复制。123 项协议断言、55 项像素断言、最终 APK 提取页面与 5 项接收页故障回归通过；实际 Android 录屏、热点与车机仍待复测。"
+    "主应用、小特和非凡盒子的按钮新增液态玻璃折射与按压回弹效果。适配深浅主题和减少动态效果设置，不支持 WebGL 2 的设备沿用普通按钮。"
   ]
 }
