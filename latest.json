@@ -1,12 +1,14 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.68",
-  "versionCode": 68,
-  "apk": "TeBieBox-0.0.68.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.68/TeBieBox-0.0.68.apk",
-  "sha256": "a6d00b387a7cec4787e385a13b3d3f477b156b34dcf864b5d14da1af2602a1d2",
-  "size": 8067025,
+  "versionName": "0.0.69",
+  "versionCode": 69,
+  "apk": "TeBieBox-0.0.69.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.69/TeBieBox-0.0.69.apk",
+  "sha256": "52ec03b19d331d04e08d168a0dcfcfff6579c78866741dd677f2da8549fff494",
+  "size": 8071121,
   "notes": [
-    "主应用、小特和非凡盒子的按钮新增液态玻璃折射与按压回弹效果。适配深浅主题和减少动态效果设置，不支持 WebGL 2 的设备沿用普通按钮。"
+    "手机投屏默认使用系统选择，可在支持的设备上共享单个应用，也可手动选择整个屏幕。连接码改为四位数字。",
+    "手机提前采集首帧，未收到画面时尝试恢复。接收页可自动切换到 HTTP 兼容模式，超时后给出提示。手机端新增采集帧数和车机取帧次数。",
+    "已通过浏览器与投屏服务联测。OPPO Find X9 Ultra 的系统授权、录屏和实际车机连接仍需实机验证。"
   ]
 }
