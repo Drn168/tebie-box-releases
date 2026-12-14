@@ -1,13 +1,14 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.70",
-  "versionCode": 70,
-  "apk": "TeBieBox-0.0.70.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.70/TeBieBox-0.0.70.apk",
-  "sha256": "2a3f87e8905e4b21303f8c6766251071713b01a6bc733850e9e3e8de3a8848e7",
-  "size": 8071121,
+  "versionName": "0.0.71",
+  "versionCode": 71,
+  "apk": "TeBieBox-0.0.71.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.71/TeBieBox-0.0.71.apk",
+  "sha256": "626f103790118df1045aceb2babef213cbf4e4a0999d83c07a99f4e88af05da3",
+  "size": 8194255,
   "notes": [
-    "首页车辆概览卡片默认显示海岸背景，无车辆定位或天气数据时也能显示。已启用的自定义壁纸优先。",
-    "增强雨雪和雷雨效果，适配深浅主题。保留 0.0.69 的投屏修复、四位连接码和液态玻璃按钮。"
+    "撤回主应用、小特和非凡盒子的全局液态玻璃按钮效果，恢复文字和按钮排版。",
+    "调整首页车辆概览和非凡盒子仪表，新增车身控制页面。",
+    "改进小特配置回读，回读失败时显示未确认状态。"
   ]
 }
