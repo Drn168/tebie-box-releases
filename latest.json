@@ -1,17 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.72",
-  "versionCode": 72,
-  "apk": "TeBieBox-0.0.72.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.72/TeBieBox-0.0.72.apk",
-  "sha256": "253a3c2e7c4bf643fe7421d9822a3f72a140ca6e3fa93ac04ab4ee6e1877ff39",
-  "size": 8871094,
+  "versionName": "0.0.73",
+  "versionCode": 73,
+  "apk": "TeBieBox-0.0.73.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.73/TeBieBox-0.0.73.apk",
+  "sha256": "bba195983fa31fce326add505b57dd89ac8b8492a5f68e38b0f809ceaf07cd7f",
+  "size": 8908033,
   "notes": [
-    "首页采用紧凑布局，停车地点下方显示已停时长、车内温度和车外温度。常用功能可自行编辑。",
-    "点击首页气温查看全屏天气。背景随天气和昼夜变化，雨滴会在车身和按钮上溅起，雪花会短暂堆积。",
-    "底部导航调整为车辆、记录、统计、设备和设置。行程、停车和充电可按时间一起查看，也可分类筛选。",
-    "用车统计支持近 7 天和 30 天对比，月度行驶里程可查看近 12 个月并进入当月行程。",
-    "设备页集中管理小特盒子、非凡盒子、行车记录仪和手机投屏。投屏新增特斯拉热点测试模式和连接诊断。",
-    "修复多个 Grafana 数据源下充电详情和费用编辑可能选错数据库的问题。优化详情返回时的筛选、页码和滚动位置恢复。"
+    "次级页面 V2 换肤、首页胎压微行与今日记录入口；紧凑首页 V2、统一导航、天气场景、记录时间线、统计对比"
   ]
 }
