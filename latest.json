@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.73",
-  "versionCode": 73,
-  "apk": "TeBieBox-0.0.73.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.73/TeBieBox-0.0.73.apk",
-  "sha256": "bba195983fa31fce326add505b57dd89ac8b8492a5f68e38b0f809ceaf07cd7f",
+  "versionName": "0.0.74",
+  "versionCode": 74,
+  "apk": "TeBieBox-0.0.74.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.74/TeBieBox-0.0.74.apk",
+  "sha256": "3996d0afc546906da3f45c5cd79d6493c48ea48029a8c164adf613aee2c51697",
   "size": 8908033,
   "notes": [
-    "次级页面 V2 换肤、首页胎压微行与今日记录入口；紧凑首页 V2、统一导航、天气场景、记录时间线、统计对比"
+    "休眠/离线停车时长持续计到当下；更多车况取消折叠精简卡片、版本/里程/胎压上移；停车卡更紧凑、能耗分析与月度统计入口；常用功能补齐非凡盒子图标、版本记录/充电统计/充电地图/驾驶报告入口"
   ]
 }
