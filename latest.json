@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.0.75",
-  "versionCode": 75,
-  "apk": "TeBieBox-0.0.75.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.0.75/TeBieBox-0.0.75.apk",
-  "sha256": "c42a033f852460df28da704cbbab838039c1973b49881ff59d617e838f10000d",
-  "size": 8912135,
+  "versionName": "0.1.0",
+  "versionCode": 100,
+  "apk": "TeBieBox-0.1.0.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.0/TeBieBox-0.1.0.apk",
+  "sha256": "c4e8b792a786bc9e497fe5d0d6c4249c8c5edfcd23b383e14524e7115af74004",
+  "size": 8916231,
   "notes": [
-    "地图 WebGL 兜底与详情页布局/就绪时机修复；遗留未结束充电过程判定修正；新增 all6 去 0x3FD、EAP331 100ms 持续覆盖与 all6 绿灯逻辑实验固件"
+    "feat: 0.1.0 紧凑首页 V2 与统一导航、天气场景、记录时间线、统计对比、小特增强"
   ]
 }
