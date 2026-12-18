@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.1",
-  "versionCode": 101,
-  "apk": "TeBieBox-0.1.1.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.1/TeBieBox-0.1.1.apk",
-  "sha256": "e155ebfedd14d1b9035ef79bd0a59434e5e0061a91cbc53a449a0797d6398539",
+  "versionName": "0.1.2",
+  "versionCode": 102,
+  "apk": "TeBieBox-0.1.2.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.2/TeBieBox-0.1.2.apk",
+  "sha256": "d244d3935bc10ed4494dd71012023f401700a7693d44c86c39777f2c7264653f",
   "size": 8916231,
   "notes": [
-    "小特增强：刷写断线后按「失败」提示并 3 秒自动重连、重连后从头重刷；最后一包已确认 0x00 仍按正在重启处理并做刷后状态页核对（≥6 页）。功能开关按所选固件自动显示对应类型（绿灯/EAP/自动泊车/EAP12-烘干），新增绿灯总开关兼容；移除 0x370 模拟力矩系列开关与选项。传输设置对齐参考站：重试 1–20、包间延时 0–500ms（默认 20ms）。"
+    "足迹地图：默认只绘制近一个月路线、加快照采样密度减半；首页常用功能改为 4×2 八宫格；移除首页车载设备、两个盒子与停车记录卡片。"
   ]
 }
