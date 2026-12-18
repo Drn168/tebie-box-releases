@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.3",
-  "versionCode": 103,
-  "apk": "TeBieBox-0.1.3.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.3/TeBieBox-0.1.3.apk",
-  "sha256": "8a1b7d72878f4f7a65cc419b84ab36bf78b32a32b4db3dbf0c503e4c12fdd2b0",
+  "versionName": "0.1.4",
+  "versionCode": 104,
+  "apk": "TeBieBox-0.1.4.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.4/TeBieBox-0.1.4.apk",
+  "sha256": "923481984db895e4efe243718501582add3565b908a7b03d0dbdf99d9e08feb1",
   "size": 8924423,
   "notes": [
-    "feat: 0.1.3 动能回收统计页、足迹地图筛选、首页卡片布局优化、小特 OTA/工具增强"
+    "feat: 0.1.4 记录时间线缓存与分页优化、电池健康/首页软件/停车卡检查更新"
   ]
 }
