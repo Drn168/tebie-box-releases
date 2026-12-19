@@ -1,12 +1,13 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.5",
-  "versionCode": 105,
-  "apk": "TeBieBox-0.1.5.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.5/TeBieBox-0.1.5.apk",
-  "sha256": "f042f2aad92e7cca9bb04a7f2e2db7d562e29682742eac9f9374fe55737a40a2",
-  "size": 8928519,
+  "versionName": "0.1.6",
+  "versionCode": 106,
+  "apk": "TeBieBox-0.1.6.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.6/TeBieBox-0.1.6.apk",
+  "sha256": "2b2c325cfacc799e4b6be08cbfc83bdcda060f9f5f1007976c07945e78438bae",
+  "size": 8932615,
   "notes": [
-    "feat: 0.1.5 首页本周动能回收卡片"
+    "feat: 0.1.6 动能回收页版本峰值与驾驶画像，首页卡片本周最高功率",
+    "fix: 更新下载线路 ghfast.top 域名失效，优先使用 gh-proxy.com 镜像"
   ]
 }
