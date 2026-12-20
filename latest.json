@@ -1,13 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.6",
-  "versionCode": 106,
-  "apk": "TeBieBox-0.1.6.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.6/TeBieBox-0.1.6.apk",
-  "sha256": "2b2c325cfacc799e4b6be08cbfc83bdcda060f9f5f1007976c07945e78438bae",
-  "size": 8932615,
+  "versionName": "0.1.7",
+  "versionCode": 107,
+  "apk": "TeBieBox-0.1.7.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.7/TeBieBox-0.1.7.apk",
+  "sha256": "414aee289b17f512a1c6effe9b6776b75a378d0c4680c9abdd3e75bc490c969a",
+  "size": 8690142,
   "notes": [
-    "feat: 0.1.6 动能回收页版本峰值与驾驶画像，首页卡片本周最高功率",
-    "fix: 更新下载线路 ghfast.top 域名失效，优先使用 gh-proxy.com 镜像"
+    "小特 1.1.49 官方固件模式（0x293 全程 AP、0x3FD 红绿灯启停、DND、绿灯续行、高速自动暂停、转向灯拨杆子项、自动打灯确认变道、解锁不限距离召唤）、设备调试帧 0xA3/0xD1 解析、授权横幅、固件预检详情、日志复制/清空、catalog manifest 加载；固件目录清理仅保留 V3 右滚轮先减后加实验固件"
   ]
 }
