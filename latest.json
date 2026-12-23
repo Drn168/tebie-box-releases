@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.7",
-  "versionCode": 107,
-  "apk": "TeBieBox-0.1.7.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.7/TeBieBox-0.1.7.apk",
-  "sha256": "414aee289b17f512a1c6effe9b6776b75a378d0c4680c9abdd3e75bc490c969a",
-  "size": 8690142,
+  "versionName": "0.1.8",
+  "versionCode": 108,
+  "apk": "TeBieBox-0.1.8.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.8/TeBieBox-0.1.8.apk",
+  "sha256": "1d1e519a5a839d677460fbb780fdfc00ca304e84ac8b9a515723b52f23a679a4",
+  "size": 8875019,
   "notes": [
-    "小特 1.1.49 官方固件模式（0x293 全程 AP、0x3FD 红绿灯启停、DND、绿灯续行、高速自动暂停、转向灯拨杆子项、自动打灯确认变道、解锁不限距离召唤）、设备调试帧 0xA3/0xD1 解析、授权横幅、固件预检详情、日志复制/清空、catalog manifest 加载；固件目录清理仅保留 V3 右滚轮先减后加实验固件"
+    "同步 free.api4.cc.cd 网站发布的 5 份小特 MCU 固件（含官方原版 1.1.49 回退入口），保留用户实验版共 6 份；小特首页车控握手超时后自动重试读取配置并解锁；非凡首页车身控制按钮不再受本机密码状态禁用，快捷指令默认展开、自动读取并移除手动读取按钮。"
   ]
 }
