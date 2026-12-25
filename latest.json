@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.10",
-  "versionCode": 110,
-  "apk": "TeBieBox-0.1.10.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.10/TeBieBox-0.1.10.apk",
-  "sha256": "6cae07aa68cc1e793b7d2ea0858fe501313f3d055b454944d9526cb307992b51",
-  "size": 8969475,
+  "versionName": "0.1.11",
+  "versionCode": 111,
+  "apk": "TeBieBox-0.1.11.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.11/TeBieBox-0.1.11.apk",
+  "sha256": "66fbc95fae2dad8f5f4f49b57982bde947658b021139313c7d1bb60afc77e78d",
+  "size": 8977667,
   "notes": [
-    "0.1.10：TeslaMate 数据层与页面全量修复（驾驶报告空态与能耗限幅、足迹抽稀、查询缓存与性能、错误透出与重试、时区固定、充电费用回写）"
+    "0.1.11：整理小特功能页开关布局、优化配置页自动保存与回读、接入 TeslaMate 4.5/4.6（海拔爬升、VIN、容量趋势、每车新电池容量）、续订 TSL 仪表数据并在读取快捷指令表时自动重读"
   ]
 }
