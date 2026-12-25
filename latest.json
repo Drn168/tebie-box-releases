@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.9",
-  "versionCode": 109,
-  "apk": "TeBieBox-0.1.9.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.9/TeBieBox-0.1.9.apk",
-  "sha256": "2e576ccb3d79ea6c02741aeaaca04e0768a257f1dd269483cbe8fc8d7febfaf9",
-  "size": 8965379,
+  "versionName": "0.1.10",
+  "versionCode": 110,
+  "apk": "TeBieBox-0.1.10.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.10/TeBieBox-0.1.10.apk",
+  "sha256": "6cae07aa68cc1e793b7d2ea0858fe501313f3d055b454944d9526cb307992b51",
+  "size": 8969475,
   "notes": [
-    "0.1.9：修复小特固件刷写失败并置顶功能开关；399guard 修复与右滚轮免打扰实验固件；车控提示与失败反馈、快捷入口迁移及过期检查清理"
+    "0.1.10：TeslaMate 数据层与页面全量修复（驾驶报告空态与能耗限幅、足迹抽稀、查询缓存与性能、错误透出与重试、时区固定、充电费用回写）"
   ]
 }
