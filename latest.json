@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.12",
-  "versionCode": 112,
-  "apk": "TeBieBox-0.1.12.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.12/TeBieBox-0.1.12.apk",
-  "sha256": "720dfcb5a2d393b9b455acd48eaa2ecfa74992e26372a1a5f6f6d11f482dc924",
-  "size": 8977667,
+  "versionName": "0.1.15",
+  "versionCode": 115,
+  "apk": "TeBieBox-0.1.15.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.15/TeBieBox-0.1.15.apk",
+  "sha256": "129f2021e555e30d96b2baff33e0a972521e3fd1c990a891e5cb408e6b856c84",
+  "size": 8973486,
   "notes": [
-    "0.1.12：对齐 TeslaMate 电池容量口径并加快基准缓存刷新（当前容量按最近 10 个充电会话结束前最后采样平均、缓存 TTL 缩短、4.6 设置变更 30 秒内同步、基准来源标注与一键切换）"
+    "perf: 降低首页天气与玻璃渲染开销并优化触控反馈（0.1.15）"
   ]
 }
