@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.15",
-  "versionCode": 115,
-  "apk": "TeBieBox-0.1.15.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.15/TeBieBox-0.1.15.apk",
-  "sha256": "129f2021e555e30d96b2baff33e0a972521e3fd1c990a891e5cb408e6b856c84",
-  "size": 8973486,
+  "versionName": "0.1.16",
+  "versionCode": 116,
+  "apk": "TeBieBox-0.1.16.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.16/TeBieBox-0.1.16.apk",
+  "sha256": "017e7a444d4a79dad7abde57f66c883b3bd24bff7a0f5d2062c460fd1237224e",
+  "size": 8977582,
   "notes": [
-    "perf: 降低首页天气与玻璃渲染开销并优化触控反馈（0.1.15）"
+    "feat: 设备页完整车型与 VIN 解码、季节修正开关拖拽手势（0.1.16）"
   ]
 }
