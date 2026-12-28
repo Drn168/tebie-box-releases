@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.19",
-  "versionCode": 119,
-  "apk": "TeBieBox-0.1.19.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.19/TeBieBox-0.1.19.apk",
-  "sha256": "02d7ea304abfb1a77277b48c917700f7e7f7b862631f1595a77302bd11767d14",
-  "size": 9530712,
+  "versionName": "1.0.1",
+  "versionCode": 120,
+  "apk": "TeBieBox-1.0.1.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v1.0.1/TeBieBox-1.0.1.apk",
+  "sha256": "226c9438ce6d29d1717e9900506079dbfed6e35539ffff50e75097f795a60b24",
+  "size": 9534808,
   "notes": [
-    "feat: Android返回键与时间轴修复、连接状态文案、设计资料归档（0.1.19）"
+    "feat: 启用 CN=tebiebox.mydrn.com 正式签名证书并升级 1.0.1；旧版需卸载后重装"
   ]
 }
