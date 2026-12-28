@@ -1,12 +1,12 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "0.1.17",
-  "versionCode": 117,
-  "apk": "TeBieBox-0.1.17.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.17/TeBieBox-0.1.17.apk",
-  "sha256": "9f2980de5c2b4bdf12c41ccf6e36b2445fcbb4a1b81096c1f6ca746b58c2d965",
+  "versionName": "0.1.18",
+  "versionCode": 118,
+  "apk": "TeBieBox-0.1.18.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v0.1.18/TeBieBox-0.1.18.apk",
+  "sha256": "0a0cfeec9b64c72b87ba21dc7996c25cb0deea95d08b1efac3fad7f2b8b9ce30",
   "size": 9530712,
   "notes": [
-    "feat: 升级 0.1.17 并统一回归环境与修复交互细节"
+    "feat: 首页近24小时滚动时间轴、服务二维码大图预览、地图横屏自适应（0.1.18）"
   ]
 }
