@@ -1,12 +1,10 @@
 {
   "packageName": "com.mydrn.tebiebox",
-  "versionName": "1.0.3",
-  "versionCode": 122,
-  "apk": "TeBieBox-1.0.3.apk",
-  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v1.0.3/TeBieBox-1.0.3.apk",
-  "sha256": "5894e076ff4564a3e6554afd9213f421cbfb5f2bb3267ddf2388b1e87e292c14",
+  "versionName": "1.0.4",
+  "versionCode": 123,
+  "apk": "TeBieBox-1.0.4.apk",
+  "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v1.0.4/TeBieBox-1.0.4.apk",
+  "sha256": "93ec6d086a3df96c98bb19ccf32c785da44230769684d6aedd699cd698f5c509",
   "size": 9538904,
-  "notes": [
-    "修复刷新、竞态、触控与 TSL 设备渲染；行车录像地址解析缓存与多段顺序播放；TSL 快捷指令表仅在指令页签读取"
-  ]
+  "notes": []
 }
