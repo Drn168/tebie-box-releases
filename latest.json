@@ -6,5 +6,7 @@
   "downloadUrl": "https://github.com/Drn168/tebie-box-releases/releases/download/v1.0.4/TeBieBox-1.0.4.apk",
   "sha256": "93ec6d086a3df96c98bb19ccf32c785da44230769684d6aedd699cd698f5c509",
   "size": 9538904,
-  "notes": []
+  "notes": [
+    "TSL 子视图与更新日志入口"
+  ]
 }
